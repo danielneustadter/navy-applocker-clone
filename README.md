@@ -1,5 +1,7 @@
 # AppLocker Clone — Military App Catalog
 
+![Screenshot](docs/screenshot.png)
+
 Recreation of a Navy "AppLocker"-style public app catalog, redesigned as a clean public-facing storefront: app grid with cards, hover effects, star ratings, download counts, sidebar category navigation, and an Air Force blue color scheme. Classification/security badges were deliberately removed since the catalog models a public app store.
 
 > **Disclaimer:** Personal prototype. Not an official U.S. Navy, Air Force, or DoD product, and not affiliated with or endorsed by any of them.
